@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+
+    <link rel="stylesheet" href="../css/secondpage.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="categoryTitle"></h1>
+    </header>
+
+    <!-- Filter & Sort (we'll make functional later) -->
+    <section class="controls">
+
+        <select id="sortSelect">
+            <option value="">Sort By</option>
+            <option value="lowToHigh">Price Low to High</option>
+            <option value="highToLow">Price High to Low</option>
+            <option value="rating">Rating</option>
+        </select>
+
+    </section>
+
+    <section class="products-container" id="productsContainer">
+
+    </section>
+
+    <script src="../js/secondpage.js"></script>
+
+</body>
+</html>
